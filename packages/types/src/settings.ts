@@ -29,6 +29,7 @@ export type TProjectSettingsTabs =
   | "features_intake"
   | "states"
   | "labels"
+  | "templates" // LEFTEQ templates
   | "estimates"
   | "automations";
 export type TProjectSettingsItem = {

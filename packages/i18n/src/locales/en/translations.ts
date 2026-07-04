@@ -499,6 +499,7 @@ export default {
     modules: "Modules",
     labels: "Labels",
     label: "Label",
+    templates: "Templates",
     admins: "Admins",
     users: "Users",
     guests: "Guests",
@@ -1734,6 +1735,30 @@ export default {
       toast: {
         error: "Error while updating the label",
       },
+    },
+    templates: {
+      heading: "Work item templates",
+      description: "Create reusable templates to quickly prefill new work items with a title, description, and properties.",
+      add_template: "Add template",
+      new_template: "New template",
+      edit_template: "Edit template",
+      template_name: "Template name",
+      template_name_placeholder: "e.g. Bug report",
+      template_name_is_required: "Template name is required",
+      default_title: "Default work item title",
+      default_title_placeholder: "Title to prefill on the new work item",
+      description_placeholder: "Add a default description or checklist",
+      empty_state: {
+        title: "No templates yet",
+        description: "Create your first template to prefill new work items.",
+      },
+      toast: {
+        create_success: "Template created successfully",
+        update_success: "Template updated successfully",
+        delete_success: "Template deleted successfully",
+        error: "Something went wrong. Please try again.",
+      },
+      delete_confirm: "Are you sure you want to delete the template",
     },
     estimates: {
       heading: "Estimates",

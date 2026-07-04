@@ -33,6 +33,7 @@ import {
   IssueParentTag,
   IssueProjectSelect,
   IssueTitleInput,
+  TemplatePicker, // LEFTEQ templates
 } from "@/components/issues/issue-modal/components";
 // helpers
 // hooks
@@ -415,6 +416,14 @@ export const IssueFormRoot = observer(function IssueFormRoot(props: IssueFormPro
                       }}
                       handleFormChange={handleFormChange}
                       renderChevron
+                    />
+                  )}
+                  {/* LEFTEQ templates: prefill a new work item from a saved template */}
+                  {projectId && !data?.id && !data?.sourceIssueId && (
+                    <TemplatePicker
+                      projectId={projectId}
+                      editorRef={editorRef}
+                      handleFormChange={handleFormChange}
                     />
                   )}
                 </div>
